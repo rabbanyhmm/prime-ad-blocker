@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prime Ad Blocker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup">
+    <div class="header">
+      <div class="title-wrap">
+        <img src="icons/icon48.png" alt="" class="icon">
+        <span class="title">Prime Ad Blocker</span>
+      </div>
+      <span id="version-text" class="version">v2.5.1</span>
+    </div>
+
+    <div class="status-row">
+      <div class="status-left">
+        <span id="status-dot" class="dot dot-idle"></span>
+        <span id="status-text" class="status-text">Checking tab...</span>
+      </div>
+      <label class="switch" title="Enable or disable ad blocker">
+        <input id="toggle-enabled" type="checkbox" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-box">
+        <div class="stat-label">Ads skipped</div>
+        <div id="metric-skipped" class="stat-value">0</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">Time saved</div>
+        <div id="metric-saved" class="stat-value">0s</div>
+      </div>
+      <div class="stat-box">
+        <div id="metric-duration-label" class="stat-label">Last ad</div>
+        <div id="metric-duration" class="stat-value">None</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">Last skip</div>
+        <div id="metric-escape" class="stat-value">0.00s</div>
+      </div>
+    </div>
+
+    <div class="footer-row">
+      <a id="update-link" class="update-link hidden" href="#" target="_blank" rel="noopener noreferrer">Update available</a>
+      <a class="report-link" href="https://github.com/rabbanyhmm/prime-ad-blocker/issues/new" target="_blank" rel="noopener noreferrer">Report</a>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
